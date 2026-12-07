@@ -53,6 +53,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0089-gray-code](https://github.com/adityaarcher/Leetcode/tree/master/0089-gray-code) |
 | [0137-single-number-ii](https://github.com/adityaarcher/Leetcode/tree/master/0137-single-number-ii) |
 | [0231-power-of-two](https://github.com/adityaarcher/Leetcode/tree/master/0231-power-of-two) |
 ## String
@@ -124,6 +125,7 @@
 | [0022-generate-parentheses](https://github.com/adityaarcher/Leetcode/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/adityaarcher/Leetcode/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/adityaarcher/Leetcode/tree/master/0046-permutations) |
+| [0089-gray-code](https://github.com/adityaarcher/Leetcode/tree/master/0089-gray-code) |
 | [0131-palindrome-partitioning](https://github.com/adityaarcher/Leetcode/tree/master/0131-palindrome-partitioning) |
 ## Bracket Sequences
 |  |
@@ -167,6 +169,7 @@
 | [0002-add-two-numbers](https://github.com/adityaarcher/Leetcode/tree/master/0002-add-two-numbers) |
 | [0062-unique-paths](https://github.com/adityaarcher/Leetcode/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/adityaarcher/Leetcode/tree/master/0069-sqrtx) |
+| [0089-gray-code](https://github.com/adityaarcher/Leetcode/tree/master/0089-gray-code) |
 | [0231-power-of-two](https://github.com/adityaarcher/Leetcode/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/adityaarcher/Leetcode/tree/master/0509-fibonacci-number) |
 | [2235-add-two-integers](https://github.com/adityaarcher/Leetcode/tree/master/2235-add-two-integers) |
