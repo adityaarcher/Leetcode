@@ -88,6 +88,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/adityaarcher/Leetcode/tree/master/0100-same-tree) |
 | [0130-surrounded-regions](https://github.com/adityaarcher/Leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/adityaarcher/Leetcode/tree/master/0200-number-of-islands) |
 | [0785-is-graph-bipartite](https://github.com/adityaarcher/Leetcode/tree/master/0785-is-graph-bipartite) |
@@ -182,6 +183,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/adityaarcher/Leetcode/tree/master/0100-same-tree) |
 | [0130-surrounded-regions](https://github.com/adityaarcher/Leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/adityaarcher/Leetcode/tree/master/0200-number-of-islands) |
 | [0785-is-graph-bipartite](https://github.com/adityaarcher/Leetcode/tree/master/0785-is-graph-bipartite) |
@@ -269,4 +271,12 @@
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/adityaarcher/Leetcode/tree/master/0374-guess-number-higher-or-lower) |
+## Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/adityaarcher/Leetcode/tree/master/0100-same-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/adityaarcher/Leetcode/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
