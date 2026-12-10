@@ -174,6 +174,7 @@
 | [0069-sqrtx](https://github.com/adityaarcher/Leetcode/tree/master/0069-sqrtx) |
 | [0089-gray-code](https://github.com/adityaarcher/Leetcode/tree/master/0089-gray-code) |
 | [0231-power-of-two](https://github.com/adityaarcher/Leetcode/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/adityaarcher/Leetcode/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/adityaarcher/Leetcode/tree/master/0509-fibonacci-number) |
 | [2235-add-two-integers](https://github.com/adityaarcher/Leetcode/tree/master/2235-add-two-integers) |
 ## Recursion
@@ -181,6 +182,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/adityaarcher/Leetcode/tree/master/0002-add-two-numbers) |
 | [0231-power-of-two](https://github.com/adityaarcher/Leetcode/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/adityaarcher/Leetcode/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/adityaarcher/Leetcode/tree/master/0509-fibonacci-number) |
 ## Depth-First Search
 |  |
