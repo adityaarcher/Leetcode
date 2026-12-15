@@ -19,6 +19,7 @@
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/adityaarcher/Leetcode/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0130-surrounded-regions](https://github.com/adityaarcher/Leetcode/tree/master/0130-surrounded-regions) |
 | [0137-single-number-ii](https://github.com/adityaarcher/Leetcode/tree/master/0137-single-number-ii) |
+| [0169-majority-element](https://github.com/adityaarcher/Leetcode/tree/master/0169-majority-element) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/adityaarcher/Leetcode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/adityaarcher/Leetcode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/adityaarcher/Leetcode/tree/master/0200-number-of-islands) |
@@ -49,6 +50,7 @@
 | ------- |
 | [0088-merge-sorted-array](https://github.com/adityaarcher/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/adityaarcher/Leetcode/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/adityaarcher/Leetcode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/adityaarcher/Leetcode/tree/master/0242-valid-anagram) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/adityaarcher/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Bit Manipulation
@@ -149,6 +151,7 @@
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/adityaarcher/Leetcode/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/adityaarcher/Leetcode/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/adityaarcher/Leetcode/tree/master/0169-majority-element) |
 ## Merge Sort
 |  |
 | ------- |
@@ -164,6 +167,7 @@
 | [0001-two-sum](https://github.com/adityaarcher/Leetcode/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/adityaarcher/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0036-valid-sudoku](https://github.com/adityaarcher/Leetcode/tree/master/0036-valid-sudoku) |
+| [0169-majority-element](https://github.com/adityaarcher/Leetcode/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/adityaarcher/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/adityaarcher/Leetcode/tree/master/0242-valid-anagram) |
 ## Math
@@ -283,4 +287,12 @@
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/adityaarcher/Leetcode/tree/master/0100-same-tree) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/adityaarcher/Leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/adityaarcher/Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
