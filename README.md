@@ -179,6 +179,7 @@
 | [0089-gray-code](https://github.com/adityaarcher/Leetcode/tree/master/0089-gray-code) |
 | [0231-power-of-two](https://github.com/adityaarcher/Leetcode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/adityaarcher/Leetcode/tree/master/0326-power-of-three) |
+| [0367-valid-perfect-square](https://github.com/adityaarcher/Leetcode/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/adityaarcher/Leetcode/tree/master/0509-fibonacci-number) |
 | [2235-add-two-integers](https://github.com/adityaarcher/Leetcode/tree/master/2235-add-two-integers) |
 ## Recursion
@@ -206,6 +207,7 @@
 | ------- |
 | [0069-sqrtx](https://github.com/adityaarcher/Leetcode/tree/master/0069-sqrtx) |
 | [0300-longest-increasing-subsequence](https://github.com/adityaarcher/Leetcode/tree/master/0300-longest-increasing-subsequence) |
+| [0367-valid-perfect-square](https://github.com/adityaarcher/Leetcode/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/adityaarcher/Leetcode/tree/master/0374-guess-number-higher-or-lower) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/adityaarcher/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Graph Theory
