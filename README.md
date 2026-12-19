@@ -26,6 +26,7 @@
 | [0200-number-of-islands](https://github.com/adityaarcher/Leetcode/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/adityaarcher/Leetcode/tree/master/0213-house-robber-ii) |
 | [0219-contains-duplicate-ii](https://github.com/adityaarcher/Leetcode/tree/master/0219-contains-duplicate-ii) |
+| [0268-missing-number](https://github.com/adityaarcher/Leetcode/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/adityaarcher/Leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/adityaarcher/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/adityaarcher/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -58,6 +59,7 @@
 | [0148-sort-list](https://github.com/adityaarcher/Leetcode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/adityaarcher/Leetcode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/adityaarcher/Leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/adityaarcher/Leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/adityaarcher/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/adityaarcher/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/adityaarcher/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -67,6 +69,7 @@
 | [0089-gray-code](https://github.com/adityaarcher/Leetcode/tree/master/0089-gray-code) |
 | [0137-single-number-ii](https://github.com/adityaarcher/Leetcode/tree/master/0137-single-number-ii) |
 | [0231-power-of-two](https://github.com/adityaarcher/Leetcode/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/adityaarcher/Leetcode/tree/master/0268-missing-number) |
 ## String
 |  |
 | ------- |
@@ -179,6 +182,7 @@
 | [0169-majority-element](https://github.com/adityaarcher/Leetcode/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/adityaarcher/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/adityaarcher/Leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/adityaarcher/Leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/adityaarcher/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/adityaarcher/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Math
@@ -189,6 +193,7 @@
 | [0069-sqrtx](https://github.com/adityaarcher/Leetcode/tree/master/0069-sqrtx) |
 | [0089-gray-code](https://github.com/adityaarcher/Leetcode/tree/master/0089-gray-code) |
 | [0231-power-of-two](https://github.com/adityaarcher/Leetcode/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/adityaarcher/Leetcode/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/adityaarcher/Leetcode/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/adityaarcher/Leetcode/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/adityaarcher/Leetcode/tree/master/0509-fibonacci-number) |
@@ -218,6 +223,7 @@
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/adityaarcher/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0069-sqrtx](https://github.com/adityaarcher/Leetcode/tree/master/0069-sqrtx) |
+| [0268-missing-number](https://github.com/adityaarcher/Leetcode/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/adityaarcher/Leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/adityaarcher/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/adityaarcher/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
