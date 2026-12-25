@@ -87,6 +87,7 @@
 | [0058-length-of-last-word](https://github.com/adityaarcher/Leetcode/tree/master/0058-length-of-last-word) |
 | [0131-palindrome-partitioning](https://github.com/adityaarcher/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0242-valid-anagram](https://github.com/adityaarcher/Leetcode/tree/master/0242-valid-anagram) |
+| [0412-fizz-buzz](https://github.com/adityaarcher/Leetcode/tree/master/0412-fizz-buzz) |
 | [0434-number-of-segments-in-a-string](https://github.com/adityaarcher/Leetcode/tree/master/0434-number-of-segments-in-a-string) |
 | [0541-reverse-string-ii](https://github.com/adityaarcher/Leetcode/tree/master/0541-reverse-string-ii) |
 | [1143-longest-common-subsequence](https://github.com/adityaarcher/Leetcode/tree/master/1143-longest-common-subsequence) |
@@ -206,6 +207,7 @@
 | [0268-missing-number](https://github.com/adityaarcher/Leetcode/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/adityaarcher/Leetcode/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/adityaarcher/Leetcode/tree/master/0367-valid-perfect-square) |
+| [0412-fizz-buzz](https://github.com/adityaarcher/Leetcode/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/adityaarcher/Leetcode/tree/master/0509-fibonacci-number) |
 | [2235-add-two-integers](https://github.com/adityaarcher/Leetcode/tree/master/2235-add-two-integers) |
 ## Recursion
@@ -333,4 +335,8 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/adityaarcher/Leetcode/tree/master/0322-coin-change) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/adityaarcher/Leetcode/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
