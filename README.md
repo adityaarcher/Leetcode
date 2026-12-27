@@ -94,6 +94,7 @@
 | [0434-number-of-segments-in-a-string](https://github.com/adityaarcher/Leetcode/tree/master/0434-number-of-segments-in-a-string) |
 | [0541-reverse-string-ii](https://github.com/adityaarcher/Leetcode/tree/master/0541-reverse-string-ii) |
 | [1143-longest-common-subsequence](https://github.com/adityaarcher/Leetcode/tree/master/1143-longest-common-subsequence) |
+| [3894-traffic-signal-color](https://github.com/adityaarcher/Leetcode/tree/master/3894-traffic-signal-color) |
 ## String Matching
 |  |
 | ------- |
@@ -214,6 +215,7 @@
 | [0412-fizz-buzz](https://github.com/adityaarcher/Leetcode/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/adityaarcher/Leetcode/tree/master/0509-fibonacci-number) |
 | [2235-add-two-integers](https://github.com/adityaarcher/Leetcode/tree/master/2235-add-two-integers) |
+| [3894-traffic-signal-color](https://github.com/adityaarcher/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -343,4 +345,5 @@
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/adityaarcher/Leetcode/tree/master/0412-fizz-buzz) |
+| [3894-traffic-signal-color](https://github.com/adityaarcher/Leetcode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
