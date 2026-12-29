@@ -52,6 +52,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/adityaarcher/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/adityaarcher/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0541-reverse-string-ii](https://github.com/adityaarcher/Leetcode/tree/master/0541-reverse-string-ii) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/adityaarcher/Leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Greedy
 |  |
 | ------- |
@@ -173,6 +174,7 @@
 | [0023-merge-k-sorted-lists](https://github.com/adityaarcher/Leetcode/tree/master/0023-merge-k-sorted-lists) |
 | [0061-rotate-list](https://github.com/adityaarcher/Leetcode/tree/master/0061-rotate-list) |
 | [0148-sort-list](https://github.com/adityaarcher/Leetcode/tree/master/0148-sort-list) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/adityaarcher/Leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -266,6 +268,7 @@
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/adityaarcher/Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/adityaarcher/Leetcode/tree/master/0232-implement-queue-using-stacks) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/adityaarcher/Leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Design
 |  |
 | ------- |
