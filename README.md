@@ -36,6 +36,7 @@
 | [0416-partition-equal-subset-sum](https://github.com/adityaarcher/Leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/adityaarcher/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0994-rotting-oranges](https://github.com/adityaarcher/Leetcode/tree/master/0994-rotting-oranges) |
+| [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/adityaarcher/Leetcode/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/adityaarcher/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/adityaarcher/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2560-house-robber-iv](https://github.com/adityaarcher/Leetcode/tree/master/2560-house-robber-iv) |
