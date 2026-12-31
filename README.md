@@ -261,6 +261,7 @@
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/adityaarcher/Leetcode/tree/master/0785-is-graph-bipartite) |
+| [1791-find-center-of-star-graph](https://github.com/adityaarcher/Leetcode/tree/master/1791-find-center-of-star-graph) |
 ## Graph Coloring
 |  |
 | ------- |
