@@ -99,6 +99,7 @@
 | [0434-number-of-segments-in-a-string](https://github.com/adityaarcher/Leetcode/tree/master/0434-number-of-segments-in-a-string) |
 | [0541-reverse-string-ii](https://github.com/adityaarcher/Leetcode/tree/master/0541-reverse-string-ii) |
 | [1143-longest-common-subsequence](https://github.com/adityaarcher/Leetcode/tree/master/1143-longest-common-subsequence) |
+| [1796-second-largest-digit-in-a-string](https://github.com/adityaarcher/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [3894-traffic-signal-color](https://github.com/adityaarcher/Leetcode/tree/master/3894-traffic-signal-color) |
 ## String Matching
 |  |
@@ -208,6 +209,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/adityaarcher/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/adityaarcher/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/adityaarcher/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1796-second-largest-digit-in-a-string](https://github.com/adityaarcher/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 ## Math
 |  |
 | ------- |
